@@ -1,0 +1,344 @@
+/* NAVBAR */
+nav {
+  background-color: #ffffff;
+  padding: 12px 25px;
+  display: flex;
+  align-items: center;
+}
+
+/* BRAND */
+.navbar-brand {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+  margin-right: 30px;
+  text-decoration: none;
+}
+
+/* MENU */
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+/* LINKS */
+nav ul li {
+  position: relative;
+}
+
+nav ul li a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* DROPDOWN */
+nav ul li ul {
+  display: none;
+  position: absolute;
+  top: 30px;
+  left: 0;
+  background: #ffffff;
+  padding: 10px 0;
+  border-radius: 6px;
+  min-width: 180px;
+}
+
+nav ul li:hover ul {
+  display: block;
+}
+
+nav ul li ul li a {
+  color: #000;
+  padding: 8px 15px;
+  display: block;
+}
+
+nav ul li ul li a:hover {
+  background: #f1f1f1;
+}
+
+/* DISABLED */
+.disabled a {
+  color: #ccc;
+  pointer-events: none;
+}
+
+/* SEARCH */
+form {
+  margin-left: auto;
+  display: flex;
+  gap: 10px;
+}
+
+input[type="search"] {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+body {
+  background-color: rgb(158, 158, 158);
+}
+
+footer {
+    
+    background-color: #f8f9fa;
+}
+
+footer {
+    background-color: #1e1e1e;
+    color: #fff;
+}
+
+footer {
+    padding: 40px 0;
+}
+
+footer p {
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+
+h2 {
+    color: rgb(255, 132, 0);
+    font-size: 30px;
+}
+
+b{
+    color: rgb(46, 83, 171);
+    font-size: 30px;
+}
+
+h3 {
+    color: rgb(222, 217, 83);
+    font-size: 30px;
+}
+
+p{
+    font-size: 25px;
+}
+
+
+h4 {
+  text-align: right;
+}
+
+
+h6{
+    text-align: right;
+}
+
+
+h5{
+    text-align: left;
+}
+
+.pre{
+  text-align: center;
+}
+
+
+h6{
+    text-align: right;
+}
+
+/* RESET */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+
+/* NAVBAR */
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0px 30px;
+background: #9a69bb;
+}
+
+
+.navbar .logo {
+color: white;
+}
+
+
+.navbar ul {
+list-style: none;
+display: flex;
+gap: 20px;
+}
+
+
+.navbar ul li a {
+color: white;
+text-decoration: none;
+}
+
+
+/* HERO */
+.hero {
+height: 300px;
+background: #f1f1f1;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+
+.hero h1 {
+font-size: 36px;
+}
+
+
+.hero .btn {
+margin-top: 15px;
+padding: 10px 20px;
+background:#9a69bb;
+color: white;
+text-decoration: none;
+border-radius: 5px;
+}
+
+
+/* SECTIONS */
+.section {
+padding: 40px 30px;
+}
+
+.title-home {
+  color: rgb(0, 0, 0);
+  font-size: 30px;
+}
+
+.text{
+  color: #000;
+  color: #1e1e1e;
+}
+
+.type{
+  color: #1e1e1e;
+}
+
+.the{
+  color: #1e1e1e;
+}
+
+.text-muted{
+  text-align: center;
+  font-size: 20px;
+}
+
+.logo{
+  font-size: 10;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  width: 100%;
+  background-color: #3d3b3b; 
+  border-radius: 10px;      
+  margin: 10px auto;         
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column; 
+  gap: 15px;              
+  max-width: 400px;
+  text-align: center;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+   text-align: center;
+}
+
+.contact-form button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #9a69bb;
+  color: white;
+  cursor: pointer;
+   text-align: center;
+}
+
+.contact-form {
+  text-align: left;      
+  margin-left: 0;        
+  margin-right: auto;    
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+  text-align: left;
+}
+.not{
+  font-size: 15px;
+}
+
+.programming{
+  font-size: 15px;
+}
+
+.png{
+  font-size: 15px;
+}
+
+.how{
+  font-size: 15px;
+}
+
+.projects{
+  font-size: 15px;
+}
+
+li{
+  font-size: 15px;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+}
+
+.logo {
+  width: 50px;
+}
+
+
+
+
+
+
+
+
+
